@@ -5,7 +5,7 @@ from servicios.restaurante import Restaurante
 # Crear restaurante
 restaurante = Restaurante()
 
-# Platillos de parrillada
+# Crear platillos
 platillo1 = Platillo(
     "Parrillada Mixta",
     18.50,
@@ -20,7 +20,7 @@ platillo2 = Platillo(
     950
 )
 
-# Bebidas
+# Crear bebidas
 bebida1 = Bebida(
     "Limonada Natural",
     2.50,
@@ -35,8 +35,8 @@ bebida2 = Bebida(
     450
 )
 
-# Prueba de encapsulación
-print("Precio original de la Parrillada Mixta:")
+# Encapsulación
+print("\nPrecio original:")
 print(platillo1.obtener_precio())
 
 platillo1.cambiar_precio(19.50)
@@ -44,11 +44,12 @@ platillo1.cambiar_precio(19.50)
 print("Nuevo precio:")
 print(platillo1.obtener_precio())
 
-# Agregar productos
-restaurante.agregar_producto(platillo1)
-restaurante.agregar_producto(platillo2)
-restaurante.agregar_producto(bebida1)
-restaurante.agregar_producto(bebida2)
+# Registrar productos
+restaurante.registrar_platillo(platillo1)
+restaurante.registrar_platillo(platillo2)
+
+restaurante.registrar_bebida(bebida1)
+restaurante.registrar_bebida(bebida2)
 
 # Mostrar productos
 restaurante.mostrar_productos()

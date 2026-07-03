@@ -1,13 +1,19 @@
 from modelos.producto import Producto
 
 class Bebida(Producto):
-    
+    """
+    Representa una bebida del restaurante.
+    """
+
     def __init__(self, nombre, precio, disponibilidad, volumen):
         super().__init__(nombre, precio, disponibilidad)
         self.volumen = volumen
 
     def mostrar_informacion(self):
-        print("=== BEBIDA ===")
+        """
+        Muestra la información de la bebida.
+        """
+        print("\n===== BEBIDA =====")
         print(f"Nombre: {self.nombre}")
         print(f"Precio: ${self.obtener_precio()}")
         print(f"Disponible: {self.disponibilidad}")

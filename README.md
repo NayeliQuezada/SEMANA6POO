@@ -1,24 +1,14 @@
-# Restaurante App
+# Restaurante App - Parrilladas
 
 ## Autor
-
 Nayeli Quezada
 
 ## Descripción
+Aplicación desarrollada en Python para gestionar los productos de un restaurante especializado en parrilladas utilizando Programación Orientada a Objetos.
 
-Restaurante App es un sistema desarrollado en Python utilizando Programación Orientada a Objetos. El programa permite registrar productos disponibles en un restaurante y mostrar su información mediante una estructura modular.
+# 📁 Estructura del proyecto
 
-## Objetivo
-
-Aplicar los principios fundamentales de la Programación Orientada a Objetos:
-
-- Herencia
-- Encapsulación
-- Polimorfismo
-
-## Estructura del Proyecto
-
-
+```text
 restaurante_app/
 │
 ├── modelos/
@@ -31,55 +21,28 @@ restaurante_app/
 │
 ├── main.py
 └── README.md
+```
 
+## Principios aplicados
 
-## Herencia
+### Herencia
+Las clases Platillo y Bebida heredan de la clase Producto.
 
-La clase Producto funciona como clase padre.
+### Encapsulación
+El atributo __precio se encuentra encapsulado y solo puede modificarse mediante métodos específicos.
 
-Las clases Platillo y Bebida heredan los atributos y métodos comunes mediante el uso de la función super().
-
-## Encapsulación
-
-El atributo:
-
-python
-__precio
-
-
-fue encapsulado para impedir modificaciones directas desde fuera de la clase.
-
-Se utilizan los métodos:
-
-python
-obtener_precio()
-cambiar_precio()
-
-
-Además se valida que el nuevo precio sea mayor que cero.
-
-## Polimorfismo
-
-Se implementó sobrescribiendo el método:
-
-python
-mostrar_informacion()
-
-
-Cada clase hija muestra información específica según el tipo de producto.
+### Polimorfismo
+Las clases Platillo y Bebida sobrescriben el método mostrar_informacion(), permitiendo mostrar información diferente para cada tipo de producto.
 
 ## Productos registrados
 
 ### Platillos
-
 - Parrillada Mixta
 - Costillas BBQ
 
 ### Bebidas
-
 - Limonada Natural
 - Té Helado
 
 ## Reflexión
-
-La Programación Orientada a Objetos permite organizar mejor los proyectos, reutilizar código mediante herencia, proteger información importante mediante encapsulación y adaptar comportamientos mediante polimorfismo. Estos principios facilitan el mantenimiento y escalabilidad de aplicaciones desarrolladas en Python.
+La Programación Orientada a Objetos permite organizar el código de manera eficiente, facilitando la reutilización, el mantenimiento y la escalabilidad de los sistemas informáticos.

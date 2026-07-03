@@ -1,17 +1,19 @@
 from modelos.producto import Producto
 
-# Clase hija Platillo
-
 class Platillo(Producto):
+    """
+    Representa un platillo de parrillada.
+    """
 
     def __init__(self, nombre, precio, disponibilidad, calorias):
-        
         super().__init__(nombre, precio, disponibilidad)
         self.calorias = calorias
 
-    # Polimorfismo
     def mostrar_informacion(self):
-        print("----- PLATILLO -----")
+        """
+        Muestra la información del platillo.
+        """
+        print("\n===== PLATILLO =====")
         print(f"Nombre: {self.nombre}")
         print(f"Precio: ${self.obtener_precio()}")
         print(f"Disponible: {self.disponibilidad}")
